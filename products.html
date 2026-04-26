@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Buabeng's Trend Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+    <main id="main-content" class="container">
+        <h1>Our Collection</h1>
+        <p style="margin-bottom:10px;">📍 Delivering to <strong>Madina, Libya Quarters</strong> and surrounding areas.</p>
+        <div class="search-container">
+            <input type="text" id="page-search-input" placeholder="Search products...">
+            <button onclick="searchText()" class="btn">Find</button>
+        </div>
+        <div class="product-grid">
+            <!-- Product 1: Hoodie -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=300&fit=crop" alt="Black streetwear hoodie">
+                <h3>Street Hoodie</h3>
+                <p>Premium cotton blend, available in all sizes</p>
+                <p class="price">GH₵ 350.00</p>
+                <button class="btn" onclick="addToCart('Street Hoodie', 'GH₵ 350.00')">🛒 Add to Cart</button>
+            </div>
+            <!-- Product 2: Earbuds -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1590658268037-6bf12f032f55?w=400&h=300&fit=crop" alt="Wireless earbuds">
+                <h3>Bass Pro Earbuds</h3>
+                <p>Bluetooth 5.0, noise cancelling, 24hr battery</p>
+                <p class="price">GH₵ 520.00</p>
+                <button class="btn" onclick="addToCart('Bass Pro Earbuds', 'GH₵ 520.00')">🛒 Add to Cart</button>
+            </div>
+            <!-- Product 3: Smart Watch -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop" alt="Smart fitness watch">
+                <h3>Fit Track Watch</h3>
+                <p>Heart rate monitor, GPS, waterproof</p>
+                <p class="price">GH₵ 750.00</p>
+                <button class="btn" onclick="addToCart('Fit Track Watch', 'GH₵ 750.00')">🛒 Add to Cart</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Buabeng's Trend Hub | Madina, Libya Quarters, Accra</p>
+        <p>📧 buabeng244@gmail.com | 📱 +233 244 495 319</p>
+    </footer>
+    <button id="back-to-top" onclick="scrollToTop()" title="Back to Top">⬆</button>
+    <a href="https://wa.me/233244495319" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">💬</a>
+    <script src="script.js"></script>
+</body>
+</html>

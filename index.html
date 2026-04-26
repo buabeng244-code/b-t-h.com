@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buabeng's Trend Hub | Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="video-header">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+        <div class="header-overlay">
+            <h1>Buabeng's Trend Hub</h1>
+            <p>Redefining Streetwear & Tech — Madina, Libya Quarters, Accra</p>
+            <div class="header-search">
+                <input type="text" id="page-search-input" placeholder="Search on page...">
+                <button onclick="searchText()" class="btn">Find</button>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide">
+                    <h2>🔥 Mega Sale - Up to 50% Off!</h2>
+                    <p>Shop the latest streetwear and tech gadgets</p>
+                    <a href="products.html" class="btn">Shop Now</a>
+                </div>
+                <div class="slide">
+                    <h2>🚚 Free Delivery in Accra</h2>
+                    <p>On all orders above GH₵ 500</p>
+                    <a href="products.html" class="btn">Explore Products</a>
+                </div>
+                <div class="slide">
+                    <h2>📱 New Tech Arrivals</h2>
+                    <p>Be the first to get the latest gadgets</p>
+                    <a href="products.html" class="btn">View Collection</a>
+                </div>
+            </div>
+            <div class="slider-dots">
+                <span class="active" onclick="goToSlide(0)"></span>
+                <span onclick="goToSlide(1)"></span>
+                <span onclick="goToSlide(2)"></span>
+            </div>
+        </div>
+
+        <section class="features-grid">
+            <div class="feature-box">
+                <h2>🚚 Free Delivery</h2>
+                <p>In Madina, Libya Quarters & nearby areas.</p>
+            </div>
+            <div class="feature-box">
+                <h2>📱 Mobile Ready</h2>
+                <p>Shop on any device, anytime.</p>
+            </div>
+            <div class="feature-box">
+                <h2>🔒 Secure Payment</h2>
+                <p>Mobile Money & Cash on Delivery.</p>
+            </div>
+        </section>
+
+        <section class="social-feed">
+            <h2>#BuabengsTrend Live Feed</h2>
+            <div class="feed-container">
+                <div class="social-card">
+                    <p><strong>@BuabengsTrendHub</strong> Just dropped the new summer collection! 🔥 <a href="#">#StreetStyle</a></p>
+                    <button class="share-btn btn">𝕏 Share</button>
+                </div>
+                <div class="social-card">
+                    <p><strong>@FashionGuru</strong> Loving the new fit from Buabeng's Trend Hub! 📸</p>
+                    <button class="share-btn btn">📷 Share</button>
+                </div>
+            </div>
+            <div class="social-buttons" style="display: flex; gap: 10px; margin-top: 15px;">
+                <a href="https://facebook.com/kwabina.bennito" class="btn" target="_blank">Facebook</a>
+                <a href="#" class="btn">Instagram</a>
+            </div>
+        </section>
+
+        <section class="reviews-section">
+            <h2>⭐ What Our Customers Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Fast delivery! The hoodie quality is amazing. Will order again!"</p>
+                    <p class="reviewer">- Kofi A., Madina</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The wireless earbuds are top-notch. Great value for money."</p>
+                    <p class="reviewer">- Ama S., Libya Quarters</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐</div>
+                    <p>"Love the watch! The fitness tracking is very accurate."</p>
+                    <p class="reviewer">- Yaw B., Madina</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <h2>📧 Join Our Newsletter</h2>
+            <p>Get exclusive deals and new arrivals straight to your inbox!</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button type="button" class="btn">Subscribe Now</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Buabeng's Trend Hub | Madina, Libya Quarters, Accra</p>
+        <p>📧 buabeng244@gmail.com | 📱 +233 244 495 319</p>
+        <p><a href="https://facebook.com/kwabina.bennito" style="color: #d2b4de;" target="_blank">Facebook: Kwabina Bennito</a></p>
+    </footer>
+
+    <button id="back-to-top" onclick="scrollToTop()" title="Back to Top">⬆</button>
+
+    <a href="https://wa.me/233244495319" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">💬</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
